@@ -22,4 +22,5 @@ ATM ini juga menyediakan transaksi 2 arah. Anda dapat memasarkan bitcoin pribadi
 Untuk berita saja, pembeli bisa memasukan uang tunai ke mesin ATM untuk membeli bitcoin dan juga memilih domisili komputerisasi yang mereka inginkan untuk mendapatkan mata uang komputerisasi hal yang demikian. Sejauh ini, General Bytes sudah memasarkan 1.500 lebih bitcoin dari semua ATM berbeda di dunia.
 
 
+
 Silahkan Kunjungi: [http://coindaily.co.id](http://coindaily.co.id)
