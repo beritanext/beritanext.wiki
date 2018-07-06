@@ -1,4 +1,4 @@
-![blockchain-indonesia](https://www.google.co.id/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiLkYeZgIrcAhWJso8KHfHwARoQjRx6BAgBEAU&url=https%3A%2F%2Fincubateafrica.net%2F2018%2F06%2F04%2Fkenyas-first-bitcoin-atm%2F&psig=AOvVaw3aE-5Kc4R0PcNYOsLIKZwr&ust=1530950232008140)
+![https://i0.wp.com/incubateafrica.net/wp-content/uploads/2018/06/Bitcoin-ATM.jpeg?resize=850%2C491&ssl=1](blockchain-indonesia)
 
 [Bitcoin Indonesia](http://coindaily.co.id) - Produsen ATM buat uang komputerisasi yang berbasis di Praha, Ceko memasang 10 mesin ATM buat uag komputerisasi yang tersebar di semua cara kereta bawah tanah di kota-kota Eropa.
 
